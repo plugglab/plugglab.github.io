@@ -276,6 +276,37 @@
   .callout p:last-child { margin: 0; }
   .callout b { font-family: var(--f-pixel); font-weight: 400; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ember); display: block; margin-bottom: .35rem; }
 
+  .soon {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .75rem 1.25rem;
+    margin: 1.75rem 0 0;
+    padding: .85rem 1.1rem;
+    border: 1px solid rgba(224, 90, 72, .45);
+    background: linear-gradient(90deg, rgba(124, 9, 9, .22), rgba(124, 9, 9, .04));
+    max-width: 46rem;
+  }
+  .soon b { font-family: var(--f-pixel); font-weight: 400; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ember); }
+  .soon span { color: var(--bone-dim); }
+  .soon a { color: var(--bone); }
+  .badge-soon {
+    font-family: var(--f-pixel);
+    font-size: .625rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--eye);
+    border: 1px solid rgba(255, 42, 26, .5);
+    padding: .2rem .5rem;
+    vertical-align: middle;
+    margin-left: .5rem;
+    animation: flicker 3.2s steps(1) infinite;
+  }
+  @keyframes flicker { 0%, 100% { opacity: 1; } 47% { opacity: 1; } 48% { opacity: .35; } 50% { opacity: 1; } 83% { opacity: .55; } 84% { opacity: 1; } }
+  .card.next { border-top: 3px solid var(--ember); }
+  .card ul { margin: 0; padding-left: 1.1rem; font-size: .9375rem; line-height: 1.55; color: var(--bone-dim); }
+  .card ul b { color: var(--bone); font-weight: 600; }
+
   .meter { margin: 2rem 0 1rem; }
   .meter-bar {
     display: grid;
@@ -413,8 +444,11 @@
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    body::before, .eyes { animation: none; }
+    body::before, .eyes, .badge-soon { animation: none; }
   }
+  .partner { display: block; margin: 1.5rem 0; max-width: 728px; text-decoration: none; }
+  .partner img { display: block; width: 100%; height: auto; border: 1px solid rgba(255,255,255,.08); }
+  .partner-note { display: block; margin-top: .35rem; font-size: .75rem; opacity: .65; }
 </style>
 </head>
 <body>
@@ -429,6 +463,7 @@
       <a href="https://modrinth.com/user/PluggLAB" target="_blank" rel="noopener">Modrinth</a>
       <a href="https://www.curseforge.com/members/plugglab/projects" target="_blank" rel="noopener">CurseForge</a>
       <a href="https://discord.gg/ZMje3neEmK" target="_blank" rel="noopener">Discord</a>
+      <a href="https://gamehosting.app/r/plugglab/minecraft-java" target="_blank" rel="sponsored noopener">Host a server</a>
     </nav>
   </div>
 
@@ -442,12 +477,14 @@
       <li>Needs <b>GeckoLib</b></li>
       <li>Singleplayer &amp; servers</li>
     </ul>
+    <p class="soon"><b>0.2 coming soon</b><span>A new Hollow, new monsters, a boss and Hollowsteel gear.</span><a href="#next">See what's coming</a></p>
   </header>
 
   <div class="layout">
     <nav class="toc" aria-label="On this page">
       <p>Contents</p>
       <ol>
+        <li><a href="#next">Coming in 0.2</a></li>
         <li><a href="#start">Getting started</a></li>
         <li><a href="#dread">Dread &amp; phases</a></li>
         <li><a href="#monsters">Monsters</a></li>
@@ -463,6 +500,76 @@
     </nav>
 
     <main id="main">
+      <section class="wiki" id="next" aria-labelledby="next-h">
+        <h2 id="next-h"><span class="n">00</span>Coming in 0.2<span class="badge-soon">Soon</span></h2>
+        <p class="lead">0.2 isn't out yet. This is what's in it so far. Things can still change before release.</p>
+        <div class="cards">
+          <article class="card next">
+            <h3>The Hollow, rebuilt</h3>
+            <ul>
+              <li>Its own land: dead grass, ash, hollow stone and slate</li>
+              <li>Three biomes: <b>Hollow Wastes</b>, <b>Hollow Woods</b>, <b>Ashen Flats</b></li>
+              <li>Hollow wood, Hollow Bricks and the glowing Veil Pillar</li>
+              <li>Hollow versions of every ore</li>
+              <li>A new way out, built from Hollow Bricks</li>
+            </ul>
+          </article>
+          <article class="card next">
+            <h3>New monsters</h3>
+            <ul>
+              <li><b>Gravewight</b>: climbs out of graves you disturb</li>
+              <li><b>Ashen</b>: gathers at campfires you light</li>
+              <li><b>Toller</b>: answers the bell</li>
+              <li><b>Hollow Hound</b>: hunts by sound, in packs</li>
+              <li><b>Lamplighter</b>: wants you to follow it</li>
+            </ul>
+          </article>
+          <article class="card next">
+            <h3>The Unmade</h3>
+            <ul>
+              <li>A boss deep in the Hollow, summoned with the Grave Bell</li>
+              <li>Three phases</li>
+              <li>Drops the Unmade Heart: two extra hearts, for good</li>
+            </ul>
+          </article>
+          <article class="card next">
+            <h3>Under the bed</h3>
+            <ul>
+              <li>The Lurker drags you under the bed</li>
+              <li>Find the <b>Nightlight</b> before you wake up</li>
+            </ul>
+          </article>
+          <article class="card next">
+            <h3>Gear</h3>
+            <ul>
+              <li><b>Hollowsteel</b> tools, armor, hammer, excavator and multitool</li>
+              <li><b>Umbral</b> gear, above netherite, from the Hollow</li>
+              <li>Ember Blade, Bell Hammer, Grave Scythe</li>
+              <li>Bellwether, Veil Ward, new charms and food</li>
+            </ul>
+          </article>
+          <article class="card next">
+            <h3>Places that remember</h3>
+            <ul>
+              <li>Break into Hollow Remains, light a camp's fire or ring a cache's bell, and something comes</li>
+              <li>Furniture and decoration, including a chair you can sit on</li>
+              <li>Hollow Crate, Hollowsteel Locker and Veil Vault storage</li>
+            </ul>
+          </article>
+          <article class="card next">
+            <h3>Also</h3>
+            <ul>
+              <li>New animations for every old monster</li>
+              <li>A tougher Faceless and a smarter Mimic</li>
+              <li>Blackouts put out every light, not just torches</li>
+              <li>New paranoia events</li>
+              <li>All new sounds</li>
+              <li>Optional Simple Voice Chat support, which you can turn off in the settings</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
       <section class="wiki" id="start" aria-labelledby="start-h">
         <h2 id="start-h"><span class="n">01</span>Getting started</h2>
         <p class="lead">TheHollowing is a slow-burn horror mod. Nothing attacks you on day one. Instead, a hidden fear meter called <em>Dread</em> rises while you play, and the world quietly starts to go wrong.</p>
@@ -472,6 +579,13 @@
           <li>Drop the TheHollowing jar into your <code>mods</code> folder and start a world.</li>
         </ol>
         <p>On the first night, listen carefully. Something will let you know it is there.</p>
+        <a class="partner" href="https://gamehosting.app/r/plugglab/minecraft-java" target="_blank" rel="sponsored noopener">
+          <picture>
+            <source media="(max-width: 600px)" srcset="img/partner/gamehosting-320x100.png">
+            <img src="img/partner/gamehosting-728x90.png" width="728" height="90" alt="Game Hosting: your own Minecraft server. Try it free for 24 hours.">
+          </picture>
+          <span class="partner-note">Want to play TheHollowing with friends? Affiliate link: we earn a commission if you sign up, at no extra cost to you.</span>
+        </a>
         <div class="callout">
           <b>Version 0.1.0</b>
           <p>This wiki covers 0.1.0, the first beta, which is the version on CurseForge and Modrinth right now. Things from the next update are not listed here yet.</p>
@@ -792,6 +906,7 @@
   <footer>
     <p>Minecraft is a trademark of Mojang Studios. TheHollowing is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft.</p>
     <p>&copy; 2026 PluggLab Studio &middot; <a href="license/">License</a></p>
+    <p><a href="https://gamehosting.app/r/plugglab/minecraft-java" target="_blank" rel="sponsored noopener">Host your own Minecraft server</a> (affiliate link)</p>
   </footer>
 </div>
 
