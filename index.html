@@ -629,6 +629,7 @@
         <ol>
           <li>Install <b>Fabric</b> (with Fabric API) or <b>NeoForge</b> for Minecraft 26.2.</li>
           <li>Install <b>GeckoLib</b> for the same loader.</li>
+          <li>Optional: install <b>Simple Voice Chat</b> if you want the Mimic to be able to copy voices. Everything else works without it.</li>
           <li>Drop the TheHollowing jar into your <code>mods</code> folder and start a world.</li>
         </ol>
         <p>On the first night, listen carefully. Something will let you know it is there.</p>
@@ -641,7 +642,7 @@
         </a>
         <div class="callout">
           <b>Version 0.2.0</b>
-          <p>0.2.0 is the version on CurseForge and Modrinth right now. Most of this wiki was written for 0.1.0. Everything new in 0.2 is listed in <a href="#next">New in 0.2</a> above.</p>
+          <p>This wiki covers 0.2.0, the alpha that is on CurseForge and Modrinth right now. For a quick list of what changed since 0.1.0, see <a href="#next">New in 0.2</a>.</p>
         </div>
         <div class="callout">
           <b>Tip</b>
@@ -673,6 +674,8 @@
           <li>Standing near a <a href="#blocks">Ward Candle</a>.</li>
           <li>Sleeping through the night (not on Intense).</li>
           <li>Calming Tea, Smelling Salts and Flares.</li>
+          <li>The Ember Charm, Camp Stew and the Nightlight.</li>
+          <li>Wearing the full Hollowsteel armor set slows how fast it grows.</li>
         </ul>
 
         <div class="callout">
@@ -683,15 +686,16 @@
         <ol class="phases">
           <li class="phase"><div class="phase-name"><span class="dot" style="background:var(--p0)"></span>Quiet<small>0+</small></div><p>Nothing yet. Enjoy it.</p></li>
           <li class="phase"><div class="phase-name"><span class="dot" style="background:var(--p1)"></span>Unease<small>10+</small></div><p>Sounds that should not be there: footsteps behind you, mining nearby, knocking, creaks, scratching, whispers, a door that opens by itself.</p></li>
-          <li class="phase"><div class="phase-name"><span class="dot" style="background:var(--p2)"></span>Paranoia<small>30+</small></div><p>The world gets touched. Torches burn out, blank signs appear, doors are left open, items get renamed, strangers write in chat. The Mimic and the Visitor appear.</p></li>
-          <li class="phase"><div class="phase-name"><span class="dot" style="background:var(--p3)"></span>Stalked<small>55+</small></div><p>You are being watched. The Shadow Stalker observes from a distance, the Crawler comes out of caves, the Faceless arrives. A low drone follows you, and sleep turns into night terrors.</p></li>
+          <li class="phase"><div class="phase-name"><span class="dot" style="background:var(--p2)"></span>Paranoia<small>30+</small></div><p>The world gets touched. Torches burn out, blank signs appear, doors are left open, items get renamed or move around your inventory, strangers write in chat. The Mimic, the Visitor, the Weeper, the Dangler, the Lamplighter and the Lurker under your bed appear.</p></li>
+          <li class="phase"><div class="phase-name"><span class="dot" style="background:var(--p3)"></span>Stalked<small>55+</small></div><p>You are being watched. The Shadow Stalker observes from a distance, the Crawler comes out of caves, Hollow Hounds hunt you underground and the Faceless arrives. Something says your name right behind you, and sleep turns into night terrors.</p></li>
           <li class="phase"><div class="phase-name"><span class="dot" style="background:var(--p4)"></span>Hunted<small>80+</small></div><p>It stops watching. In the dark, the Shadow Stalker hunts you. Run, ring a bell, or light a flare.</p></li>
         </ol>
       </section>
 
       <section class="wiki" id="monsters" aria-labelledby="monsters-h">
         <h2 id="monsters-h"><span class="n">03</span>Monsters</h2>
-        <p>Monsters sent by TheHollowing are <em>directed</em>: they come for one player. The Shadow Stalker and the Faceless cannot be hurt while they are after you. Every one of them can be driven away by light, sound and salt.</p>
+        <p>Monsters sent by TheHollowing are <em>directed</em>: they come for one player. Some of them cannot be hurt while they are after you. Every one of them can be driven away by light, sound and salt. Their eyes glow in the dark, with or without shaders.</p>
+        <h3>The ones that find you</h3>
         <div class="cards">
           <article class="card monster">
             <h3>Shadow Stalker</h3>
@@ -706,10 +710,22 @@
             <p class="counter">Light. It dissolves in bright places. It can also be killed.</p>
           </article>
           <article class="card monster">
+            <h3>Faceless</h3>
+            <ul class="tags"><li class="hot">Stalked</li></ul>
+            <p>Very tall, with no face at all. It only moves when you are not looking, and if you run, it follows. It puts out the lights around it and can hit twice. When it reaches you, everything goes dark.</p>
+            <p class="counter">Stare at it for a few seconds and it vanishes. Daylight also sends it away. Smelling Salts clear the darkness after it strikes.</p>
+          </article>
+          <article class="card monster">
+            <h3>Hollow Hound</h3>
+            <ul class="tags"><li class="hot">Stalked</li><li>Underground</li></ul>
+            <p>Gaunt hounds that hunt in packs of two or three in dark caves. They are nearly blind and hunt by sound. Walking is loud enough, and sprinting can be heard from far away.</p>
+            <p class="counter">Sneak. Move slowly and quietly and they lose you. They can be killed.</p>
+          </article>
+          <article class="card monster">
             <h3>Mimic</h3>
             <ul class="tags"><li>Paranoia</li></ul>
-            <p>It looks exactly like you, down to your skin. It repeats what you type in chat back to you, and sometimes it laughs.</p>
-            <p class="counter">Do not trust a player who looks like you.</p>
+            <p>It looks exactly like you, down to your skin, and it is getting harder to tell apart from a real player. It repeats what you type in chat back to you, and sometimes it laughs. With Simple Voice Chat, and only if you allow it, it can even use your voice.</p>
+            <p class="counter">Do not trust a player who looks like you. Voice copying can be turned off in the <a href="#settings">settings</a>.</p>
           </article>
           <article class="card monster">
             <h3>Visitor</h3>
@@ -732,29 +748,60 @@
           <article class="card monster">
             <h3>Lurker</h3>
             <ul class="tags"><li>Paranoia</li><li>Your bed</li></ul>
-            <p>It lives under your bed. Some nights you lie down and hear it breathing: &ldquo;You can&rsquo;t sleep, something is under your bed.&rdquo; Pale fingers reach out from the dark. Get too close without looking and it grabs your ankle.</p>
-            <p class="counter">Look straight at it. It hates being seen and vanishes. Then you can sleep.</p>
+            <p>It lives under your bed. Some nights you lie down and hear it breathing. Pale fingers reach out from the dark. Get too close without looking and it grabs you and drags you under the bed. See <a href="#events">Under the bed</a>.</p>
+            <p class="counter">Look straight at it. It hates being seen and vanishes. Then you can sleep. Carrying the Nightlight means it can never drag you under.</p>
           </article>
           <article class="card monster">
-            <h3>Faceless</h3>
-            <ul class="tags"><li class="hot">Stalked</li></ul>
-            <p>Very tall, with no face at all. It only moves when you are not looking. Every time you turn away, it is closer. When it reaches you, everything goes dark.</p>
-            <p class="counter">Stare at it for a few seconds and it vanishes. Daylight also sends it away.</p>
+            <h3>Lamplighter</h3>
+            <ul class="tags"><li>Paranoia</li><li>Outside at night</li></ul>
+            <p>A thin figure carrying a lantern, far off in the dark. It walks away from you slowly, as if it wants you to follow. Follow it too far, or get too close, and the light goes out.</p>
+            <p class="counter">Do not follow it. It can be killed and drops its lantern.</p>
+          </article>
+        </div>
+        <h3>The ones you wake up</h3>
+        <p>These come from <a href="#structures">structures</a>. Each one only happens once per structure, and you can turn them off with <b>Structure Events</b> in the settings.</p>
+        <div class="cards">
+          <article class="card monster">
+            <h3>Gravewight</h3>
+            <ul class="tags"><li>Hollow Remains</li></ul>
+            <p>Break or place a block in Hollow Remains and the dead claw their way up out of the dirt around you. One or two Gravewights climb out a few seconds later. Their hits slow you down.</p>
+            <p class="counter">Fight them or run. They drop Grave Dust, used for Hollowsteel.</p>
+          </article>
+          <article class="card monster">
+            <h3>Ashen</h3>
+            <ul class="tags"><li>Abandoned Camp</li></ul>
+            <p>Light the campfire at an abandoned camp and you hear footsteps. Soon three to five figures of ash stand in a ring around the fire. They only move when you look away. Stay in the firelight until they crumble, or they come for you.</p>
+            <p class="counter">Keep the fire lit and stay close to it. They drop Ashen Embers.</p>
+          </article>
+          <article class="card monster">
+            <h3>Toller</h3>
+            <ul class="tags"><li>Survivor Cache</li></ul>
+            <p>Ring the bell at a survivor cache and something answers. Three tolls, each one closer, and then the Toller walks out of the dark, a bell where its head should be. When it rings it, you slow down and your screen goes dark.</p>
+            <p class="counter">It can be killed. It drops Bell Shards and sometimes a Hollow Bell.</p>
+          </article>
+        </div>
+        <h3>The boss</h3>
+        <div class="cards">
+          <article class="card monster">
+            <h3>The Unmade</h3>
+            <ul class="tags"><li class="hot">Boss</li><li>Deep in the Hollow</li></ul>
+            <p>Summoned in the Hollow with the Grave Bell. It has three phases. First it slams the ground and calls Crawlers. Then it tolls the bells it is made of to blind you, and blinks behind you. At the end it gets faster, calls Hollow Hounds and heals from your hits.</p>
+            <p class="counter">Bring Umbral gear or at least full Hollowsteel. It drops Hollow Hearts, Veil Shards, Veil Upgrade templates, a Veil Lock and the Unmade Heart: two extra hearts for good, once per player.</p>
           </article>
         </div>
       </section>
 
       <section class="wiki" id="events" aria-labelledby="events-h">
         <h2 id="events-h"><span class="n">04</span>Events</h2>
-        <p>Events come every few minutes, faster the higher your Dread. They never happen while you are fighting, sleeping, in a menu, or near a Ward Candle.</p>
+        <p>Events come every few minutes, faster the higher your Dread. They never happen while you are fighting, sleeping, in a menu, or near a Ward Candle. Nothing happens during your first quiet days; you can change how many in the settings, along with the most events per hour.</p>
         <div class="table-wrap">
           <table>
             <thead><tr><th scope="col">From</th><th scope="col">What happens</th></tr></thead>
             <tbody>
-              <tr><td><span class="pill p1">Unease</span></td><td>Footsteps behind you, mining in the walls, a door opening, knocking, creaking wood, scratching beside you, footsteps above you, whispers, strange ambience.</td></tr>
-              <tr><td><span class="pill p2">Paranoia</span></td><td>Torches burn out, blank signs appear, doors you closed are left open, an item gets renamed, a stranger writes in chat, someone whispers in chat, glass gets tapped, a music box plays near your bed, a door slams far away, a distant scream. The Mimic and the Visitor.</td></tr>
-              <tr><td><span class="pill p2">Paranoia</span></td><td>A whisper right in your ear. Breathing under your bed when you come home at night. Sobbing in the dark: the Weeper. Creaking above you: the Dangler. Two of your hotbar items quietly swap places.</td></tr>
-              <tr><td><span class="pill p3">Stalked</span></td><td>A fake death message, total silence, the Crawler, a figure watching you, the Faceless, jumpscares in the dark, every torch around you burning out at once, and a sign by your bed with your name on it.</td></tr>
+              <tr><td><span class="pill p1">Unease</span></td><td>Footsteps behind you, your own footsteps echoing a moment late, mining in the walls, a door opening, knocking, creaking wood, scratching beside you, footsteps above you, whispers, strange ambience.</td></tr>
+              <tr><td><span class="pill p2">Paranoia</span></td><td>Torches burn out, blank signs appear, doors you closed are left open, an item gets renamed, an item moves to another slot, two hotbar items swap places, a stranger writes in chat, someone whispers in chat, a fake advancement pops up, glass gets tapped, a music box plays near your bed, a door slams far away, a distant scream.</td></tr>
+              <tr><td><span class="pill p2">Paranoia</span></td><td>A whisper right in your ear. Breathing under your bed. Sobbing in the dark: the Weeper. Creaking above you: the Dangler. A lantern far away at night: the Lamplighter. The Mimic and the Visitor.</td></tr>
+              <tr><td><span class="pill p3">Stalked</span></td><td>A fake death message, total silence, something saying your name right behind you, a hit from nothing followed by laughter, a figure watching you, the Crawler, Hollow Hounds in the caves, the Faceless, jumpscares in the dark, a blackout that puts out every light around you, and a sign by your bed with your name on it.</td></tr>
             </tbody>
           </table>
         </div>
@@ -763,9 +810,11 @@
           <p>On a server, the scariest events are saved for one player at a time: whoever has the most Dread and is alone.</p>
         </div>
         <h3>Jumpscares</h3>
-        <p>When the Shadow Stalker catches you, when the Faceless strikes, during night terrors, and sometimes in the dark, a face fills your screen with a scream. They can be turned off in the settings.</p>
+        <p>When the Shadow Stalker catches you, when the Faceless strikes, during night terrors, and sometimes in the dark, a face fills your screen with a scream. There are five different faces. They can be turned off in the settings.</p>
         <h3>Bad nights</h3>
-        <p>From Paranoia on, beds stop being safe. Something may be under yours when you try to sleep. From Stalked on, night terrors can tear you out of sleep and leave something waiting beside the bed.</p>
+        <p>From Paranoia on, beds stop being safe. Something may be under yours when you try to sleep. From Stalked on, night terrors can tear you out of sleep and leave something waiting beside the bed. A Dreamcatcher catches them for you.</p>
+        <h3>Under the bed</h3>
+        <p>If the Lurker gets hold of you, it drags you under the bed into a huge, dusty room full of cobwebs and fog. Somewhere down there a light is shining: the <b>Nightlight</b>. You have until you wake up to reach it. Grab it and you come back with it. Miss it and you just wake up in your bed.</p>
         <h3>Talking to it</h3>
         <p>Sometimes, if you ask questions in chat, something answers. Try asking who it is.</p>
       </section>
@@ -773,17 +822,30 @@
       <section class="wiki" id="hollow" aria-labelledby="hollow-h">
         <h2 id="hollow-h"><span class="n">05</span>The Hollow</h2>
         <p class="lead">When one of its monsters kills you, you do not respawn. You wake up in the Hollow.</p>
-        <p>The Hollow is a grey, foggy dimension of dead land. You arrive weak, with your Dread climbing fast, and the message <em>&ldquo;You were not allowed to die.&rdquo;</em></p>
+        <p>The Hollow is a grey, foggy dimension with its own land: dead grass, ash, Hollow Stone and Hollow Slate. You arrive weak, with your Dread climbing fast, and the message <em>&ldquo;You were not allowed to die.&rdquo;</em></p>
+        <div class="cards">
+          <article class="card"><h3>Hollow Wastes</h3><p>Open, empty ground. Nowhere to hide and nothing to hide behind.</p></article>
+          <article class="card"><h3>Hollow Woods</h3><p>A thin forest of dead Hollow trees. Good for wood, bad for seeing what is coming.</p></article>
+          <article class="card"><h3>Ashen Flats</h3><p>Ash and thorns as far as the fog lets you see.</p></article>
+        </div>
+        <h3>What you can find</h3>
+        <ul>
+          <li>Hollow Stone and Hollow Slate versions of every ore. Emeralds can show up anywhere.</li>
+          <li><b>Veilstone Ore</b>, which drops Veil Shards. It only exists in the Hollow.</li>
+          <li>Hollow wood for building, and buried fossils.</li>
+          <li>Monsters killed in the Hollow can drop Hollow Hearts, Veil Upgrade templates and Veil Locks. That is what <a href="#items">Umbral gear</a> is made of.</li>
+          <li>The Unmade, if you ring the Grave Bell.</li>
+        </ul>
         <h3>Getting out</h3>
         <ul>
-          <li>Somewhere in the fog, a bell is ringing. Follow the sound.</li>
-          <li>It leads to a doorway. Reach it to get back to your world.</li>
+          <li>Somewhere in the fog, a bell is ringing. Follow the sound, or use a <b>Bellwether</b>, which points the way.</li>
+          <li>It leads to a doorway of Hollow Bricks and Veil Pillars, lit by bone lanterns. Step through to get back to your world.</li>
           <li>You are not alone in there. The closer you get to the way out, the closer something else gets too.</li>
           <li>Beds do not work in the Hollow.</li>
         </ul>
         <div class="callout">
           <b>For real this time</b>
-          <p>If you die in the Hollow, you die for real. Escaping does not make you safe either: it remembers the way to you now.</p>
+          <p>If you die in the Hollow, you die for real, unless you carry a <b>Veil Ward</b>, which shatters and pulls you out instead. Escaping does not make you safe either: it remembers the way to you now.</p>
         </div>
         <p>Being taken and getting out each give a hidden advancement. If you would rather just die and respawn, turn off <b>The Hollow</b> in the <a href="#settings">settings</a>.</p>
       </section>
@@ -791,6 +853,7 @@
       <section class="wiki" id="items" aria-labelledby="items-h">
         <h2 id="items-h"><span class="n">06</span>Items</h2>
         <p>All items are in the <b>TheHollowing</b> creative tab.</p>
+        <h3>Survival tools</h3>
         <div class="cards">
           <article class="card">
             <h3>Hollow Bell</h3>
@@ -855,10 +918,132 @@
             <p>Sometimes left behind when a Shadow Stalker is driven off. Used to make Ward Candles and Stand-In Effigies.</p>
           </article>
         </div>
+        <h3>Things monsters leave behind</h3>
+        <div class="cards">
+          <article class="card">
+            <h3>Grave Dust</h3>
+            <p>Dropped by Gravewights. Used for Hollowsteel and the Grave Scythe.</p>
+          </article>
+          <article class="card">
+            <h3>Ashen Ember</h3>
+            <p>Dropped by the Ashen. It never cools. Used for the Ember Blade and the Ember Charm.</p>
+          </article>
+          <article class="card">
+            <h3>Bell Shard</h3>
+            <p>Dropped by the Toller. It still hums. Used for Hollowsteel, the Bell Hammer, charms and the Bellwether.</p>
+          </article>
+          <article class="card">
+            <h3>Veil Shard</h3>
+            <p>Mined from Veilstone Ore in the Hollow, and dropped by the Unmade.</p>
+          </article>
+          <article class="card">
+            <h3>Hollow Heart</h3>
+            <p>Torn from monsters killed in the Hollow. It still beats, slowly. The key to Umbral gear.</p>
+          </article>
+          <article class="card">
+            <h3>Veil Lock</h3>
+            <p>Only found in the Hollow. Used to build the Veil Vault.</p>
+          </article>
+        </div>
+        <h3>Hollowsteel</h3>
+        <p>A full set of tools and armor between iron and diamond. Every Hollowsteel weapon and tool deals extra damage to the mod&rsquo;s monsters, and wearing the full armor set slows your Dread.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Hollowsteel Ingot</h3>
+            <p>Iron quenched in grave dust and rung with bell shards. Used for the sword, pickaxe, axe, shovel, hoe and the four armor pieces, with the usual vanilla shapes.</p><div class="recipe"><div class="grid3" aria-label="Recipe: grave dust, bell shard, grave dust; three iron ingots; grave dust, bell shard, grave dust"><span>Grave dust</span><span>Bell shard</span><span>Grave dust</span><span>Iron</span><span>Iron</span><span>Iron</span><span>Grave dust</span><span>Bell shard</span><span>Grave dust</span></div><span class="arrow">&rarr;</span><span class="out">Ingot</span></div>
+          </article>
+          <article class="card">
+            <h3>Hollowsteel Multitool</h3>
+            <p>A pickaxe, axe, shovel and hoe in one. Use it on a block to strip logs or make paths, sneak and use to till.</p><div class="recipe"><div class="grid3" aria-label="Recipe: hollowsteel pickaxe, axe, shovel; ingot in the middle; hoe at the bottom"><span>Pick&shy;axe</span><span>Axe</span><span>Shovel</span><span></span><span>Ingot</span><span></span><span></span><span>Hoe</span><span></span></div><span class="arrow">&rarr;</span><span class="out">Multitool</span></div>
+          </article>
+          <article class="card">
+            <h3>Hollowsteel Hammer</h3>
+            <p>Mines a 3&times;3 area of stone and ore.</p><div class="recipe"><div class="grid3" aria-label="Recipe: three ingots; ingot, stick, ingot; stick"><span>Ingot</span><span>Ingot</span><span>Ingot</span><span>Ingot</span><span>Stick</span><span>Ingot</span><span></span><span>Stick</span><span></span></div><span class="arrow">&rarr;</span><span class="out">Hammer</span></div>
+          </article>
+          <article class="card">
+            <h3>Hollowsteel Excavator</h3>
+            <p>Digs a 3&times;3 area of dirt, sand and gravel.</p><div class="recipe"><div class="grid3" aria-label="Recipe: ingot; ingot, stick, ingot; stick"><span></span><span>Ingot</span><span></span><span>Ingot</span><span>Stick</span><span>Ingot</span><span></span><span>Stick</span><span></span></div><span class="arrow">&rarr;</span><span class="out">Excavator</span></div>
+          </article>
+          <article class="card">
+            <h3>Ember Blade</h3>
+            <p>Its edge never cooled. Sets what it cuts on fire, and a kill warms you against the flames.</p><div class="recipe"><div class="grid3" aria-label="Recipe: ember; ember, hollowsteel sword, ember; blaze rod"><span></span><span>Ember</span><span></span><span>Ember</span><span>Hollow&shy;steel sword</span><span>Ember</span><span></span><span>Blaze rod</span><span></span></div><span class="arrow">&rarr;</span><span class="out">Blade</span></div>
+          </article>
+          <article class="card">
+            <h3>Bell Hammer</h3>
+            <p>Every blow tolls. Nearby horrors are thrown back and slowed by the sound.</p><div class="recipe"><div class="grid3" aria-label="Recipe: bell shard, ingot, bell shard twice; stick"><span>Bell shard</span><span>Ingot</span><span>Bell shard</span><span>Bell shard</span><span>Ingot</span><span>Bell shard</span><span></span><span>Stick</span><span></span></div><span class="arrow">&rarr;</span><span class="out">Hammer</span></div>
+          </article>
+          <article class="card">
+            <h3>Grave Scythe</h3>
+            <p>Long reach and a wide sweep. Whatever it touches starts to wither.</p><div class="recipe"><div class="grid3" aria-label="Recipe: ingot, ingot, grave dust; grave dust, stick; stick"><span>Ingot</span><span>Ingot</span><span>Grave dust</span><span>Grave dust</span><span>Stick</span><span></span><span>Stick</span><span></span><span></span></div><span class="arrow">&rarr;</span><span class="out">Scythe</span></div>
+          </article>
+        </div>
+        <h3>Umbral</h3>
+        <p>Gear above netherite, made from what the Hollow tried to keep. Umbral weapons and tools deal double damage to monsters of the Hollow.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Umbral Ingot</h3>
+            <p>Hollowsteel fed a Hollow Heart and bound in Veil Shards.</p><div class="recipe"><div class="grid3" aria-label="Recipe: veil shard, hollowsteel ingot, veil shard; ingot, hollow heart, ingot; veil shard, ingot, veil shard"><span>Veil shard</span><span>Hollow&shy;steel</span><span>Veil shard</span><span>Hollow&shy;steel</span><span>Hollow heart</span><span>Hollow&shy;steel</span><span>Veil shard</span><span>Hollow&shy;steel</span><span>Veil shard</span></div><span class="arrow">&rarr;</span><span class="out">Umbral</span></div>
+          </article>
+          <article class="card">
+            <h3>Umbral gear</h3>
+            <p>Upgrade Hollowsteel armor, the sword, pickaxe, axe and multitool at a smithing table with a <b>Veil Upgrade Smithing Template</b> and an Umbral Ingot. The template drops from monsters in the Hollow and can be copied with Veil Shards and Hollow Slate.</p>
+          </article>
+          <article class="card">
+            <h3>Umbral Blade</h3>
+            <p>Double damage to monsters of the Hollow, and it marks them so they cannot hide. It can wound the things that hunt you, even the ones nothing else can touch.</p>
+          </article>
+        </div>
+        <h3>The Hollow and the Unmade</h3>
+        <div class="cards">
+          <article class="card">
+            <h3>Bellwether</h3>
+            <p>A compass that listens for the bell. Use it in the Hollow to find the way out.</p><div class="recipe"><div class="grid3" aria-label="Recipe: bell shard, veil shard, bell shard; veil shard, compass, veil shard; bell shard, veil shard, bell shard"><span>Bell shard</span><span>Veil shard</span><span>Bell shard</span><span>Veil shard</span><span>Com&shy;pass</span><span>Veil shard</span><span>Bell shard</span><span>Veil shard</span><span>Bell shard</span></div><span class="arrow">&rarr;</span><span class="out">Bellwether</span></div>
+          </article>
+          <article class="card">
+            <h3>Veil Ward</h3>
+            <p>If you would die in the Hollow while carrying it, it shatters and pulls you out instead.</p><div class="recipe"><div class="grid3" aria-label="Recipe: veil shard, hollow heart, veil shard; heart, totem of undying, heart; veil shard, heart, veil shard"><span>Veil shard</span><span>Hollow heart</span><span>Veil shard</span><span>Hollow heart</span><span>Totem</span><span>Hollow heart</span><span>Veil shard</span><span>Hollow heart</span><span>Veil shard</span></div><span class="arrow">&rarr;</span><span class="out">Ward</span></div>
+          </article>
+          <article class="card">
+            <h3>Grave Bell</h3>
+            <p>Ring it in the Hollow and the thing that made it will come: the Unmade.</p><div class="recipe"><div class="grid3" aria-label="Recipe: veil shard, hollow heart, veil shard; bell shard, bell, bell shard; veil shard, hollow heart, veil shard"><span>Veil shard</span><span>Hollow heart</span><span>Veil shard</span><span>Bell shard</span><span>Bell</span><span>Bell shard</span><span>Veil shard</span><span>Hollow heart</span><span>Veil shard</span></div><span class="arrow">&rarr;</span><span class="out">Grave Bell</span></div>
+          </article>
+          <article class="card">
+            <h3>Unmade Heart</h3>
+            <p>Dropped by the Unmade. Use it to gain two extra hearts for good. It only works once per player.</p>
+          </article>
+          <article class="card">
+            <h3>Nightlight</h3>
+            <p>Found under the bed. Use it to drive off everything hunting you, make nearby monsters glow and steady your nerves. While you carry it, nothing can drag you under the bed.</p>
+          </article>
+        </div>
+        <h3>Charms and food</h3>
+        <div class="cards">
+          <article class="card">
+            <h3>Tolling Charm</h3>
+            <p>Chimes when something hunting you comes near. The closer it is, the higher it rings.</p><div class="recipe"><div class="grid3" aria-label="Recipe: string; three bell shards; bell shard"><span></span><span>String</span><span></span><span>Bell shard</span><span>Bell shard</span><span>Bell shard</span><span></span><span>Bell shard</span><span></span></div><span class="arrow">&rarr;</span><span class="out">Charm</span></div>
+          </article>
+          <article class="card">
+            <h3>Ember Charm</h3>
+            <p>Use it to warm yourself: it calms your Dread and keeps the flames off for a while.</p><div class="recipe"><div class="grid3" aria-label="Recipe: string; iron nugget, ashen ember, iron nugget; iron nugget"><span></span><span>String</span><span></span><span>Nugget</span><span>Ember</span><span>Nugget</span><span></span><span>Nugget</span><span></span></div><span class="arrow">&rarr;</span><span class="out">Charm</span></div>
+          </article>
+          <article class="card">
+            <h3>Camp Stew</h3>
+            <p>A hot meal. For a moment it feels like someone is looking after you.</p><p class="recipe shapeless"><span><b>Shapeless</b>Bowl + Cooked Beef + Baked Potato + Carrot + Brown Mushroom</span></p>
+          </article>
+          <article class="card">
+            <h3>Stale Ration</h3>
+            <p>Hard as wood. Someone saved it for later. Found in structure chests.</p>
+          </article>
+          <article class="card">
+            <h3>Old Photograph</h3>
+            <p>A family at a campfire. There is one more person in it than there are faces. Found in chests and on Gravewights.</p>
+          </article>
+        </div>
       </section>
 
       <section class="wiki" id="blocks" aria-labelledby="blocks-h">
         <h2 id="blocks-h"><span class="n">07</span>Blocks</h2>
+        <h3>Protection</h3>
         <div class="cards">
           <article class="card">
             <h3>Ward Candle</h3>
@@ -880,39 +1065,99 @@
             <p class="recipe shapeless"><span><b>Shapeless</b>Burnt-Out Torch + Coal or Charcoal &rarr; Torch</span></p>
           </article>
         </div>
+        <h3>Building blocks</h3>
+        <div class="cards">
+          <article class="card">
+            <h3>Hollow wood</h3>
+            <p>Hollow Logs, Wood, Planks, Stairs, Slabs, Fences, Fence Gates, Doors, Trapdoors and Leaves, from the dead trees of the Hollow.</p>
+          </article>
+          <article class="card">
+            <h3>Hollow stone</h3>
+            <p>Hollow Stone, Hollow Cobblestone, Hollow Slate, Hollow Dirt, Hollow Grass Block and Hollow Ash. Hollow Bricks are made from four Hollow Stone, and come cracked and chiseled too.</p>
+          </article>
+          <article class="card">
+            <h3>Veil Pillar</h3>
+            <p>The pale glowing pillar that marks the way out of the Hollow.</p>
+          </article>
+          <article class="card">
+            <h3>Hollow ores</h3>
+            <p>Coal, iron, copper, gold, redstone, lapis, diamond and emerald, each in a Hollow Stone and a Hollow Slate version, plus Veilstone Ore.</p>
+          </article>
+        </div>
+        <h3>Furniture</h3>
+        <div class="cards">
+          <article class="card">
+            <h3>Old Chair</h3>
+            <p>You can sit on it.</p><div class="recipe"><div class="grid3" aria-label="Recipe: rotten planks; three rotten planks; stick, stick"><span>Rotten planks</span><span></span><span></span><span>Rotten planks</span><span>Rotten planks</span><span>Rotten planks</span><span>Stick</span><span></span><span>Stick</span></div><span class="arrow">&rarr;</span><span class="out">Chair</span></div>
+          </article>
+          <article class="card">
+            <h3>Candelabra</h3>
+            <p>Three candles on an iron stand.</p><div class="recipe"><div class="grid3" aria-label="Recipe: three candles; nugget, iron ingot, nugget; iron ingot"><span>Candle</span><span>Candle</span><span>Candle</span><span>Nugget</span><span>Iron</span><span>Nugget</span><span></span><span>Iron</span><span></span></div><span class="arrow">&rarr;</span><span class="out">Candelabra</span></div>
+          </article>
+          <article class="card">
+            <h3>And more</h3>
+            <p>Rotten Planks, Dusty Bookshelf, Gravestone, Mossy Gravestone, Old Table, Bone Pile, Hanging Cage, Specimen Jar and Bone Lantern. Most of them turn up in structures.</p>
+          </article>
+        </div>
+        <h3>Storage</h3>
+        <p>All three work with hoppers and with pipes from other mods.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Hollow Crate</h3>
+            <p>A plain wooden crate.</p><div class="recipe"><div class="grid3" aria-label="Recipe: log, planks, log; planks, empty, planks; log, planks, log"><span>Hollow log</span><span>Hollow planks</span><span>Hollow log</span><span>Hollow planks</span><span></span><span>Hollow planks</span><span>Hollow log</span><span>Hollow planks</span><span>Hollow log</span></div><span class="arrow">&rarr;</span><span class="out">Crate</span></div>
+          </article>
+          <article class="card">
+            <h3>Hollowsteel Locker</h3>
+            <p>Bigger and sturdier.</p><div class="recipe"><div class="grid3" aria-label="Recipe: hollowsteel ingots around a hollow crate"><span>Ingot</span><span>Ingot</span><span>Ingot</span><span>Ingot</span><span>Crate</span><span>Ingot</span><span>Ingot</span><span>Ingot</span><span>Ingot</span></div><span class="arrow">&rarr;</span><span class="out">Locker</span></div>
+          </article>
+          <article class="card">
+            <h3>Veil Vault</h3>
+            <p>The biggest one. Whatever it locks, the Hollow cannot take back.</p><div class="recipe"><div class="grid3" aria-label="Recipe: veil shard, hollow slate, veil shard; locker, veil lock, locker; veil shard, hollow slate, veil shard"><span>Veil shard</span><span>Hollow slate</span><span>Veil shard</span><span>Locker</span><span>Veil Lock</span><span>Locker</span><span>Veil shard</span><span>Hollow slate</span><span>Veil shard</span></div><span class="arrow">&rarr;</span><span class="out">Vault</span></div>
+          </article>
+        </div>
       </section>
 
       <section class="wiki" id="structures" aria-labelledby="structures-h">
         <h2 id="structures-h"><span class="n">08</span>Structures</h2>
-        <p>Three kinds of ruins are scattered around the world. Their chests hold journals, flares, salt and other supplies left behind by those who came before.</p>
+        <p>Three kinds of ruins are scattered around the world and the Hollow. Their chests hold journals, flares, salt and other supplies left behind by those who came before. Each one also remembers you, once.</p>
         <div class="cards">
-          <article class="card"><h3>Abandoned Camp</h3><p>A camp someone left in a hurry.</p></article>
-          <article class="card"><h3>Survivor Cache</h3><p>A hidden stash of supplies. Someone planned to come back for it.</p></article>
-          <article class="card"><h3>Hollow Remains</h3><p>What is left of a place it already visited.</p></article>
+          <article class="card"><h3>Hollow Remains</h3><p>What is left of a place it already visited. Break or place a block here and Gravewights climb out of the ground.</p></article>
+          <article class="card"><h3>Abandoned Camp</h3><p>A camp someone left in a hurry. Light its campfire and the Ashen gather around it.</p></article>
+          <article class="card"><h3>Survivor Cache</h3><p>A hidden stash of supplies. Someone planned to come back for it. Ring its bell and the Toller answers.</p></article>
         </div>
+        <p>Don&rsquo;t want ruins to do anything? Turn off <b>Structure Events</b> in the <a href="#settings">settings</a>.</p>
       </section>
 
       <section class="wiki" id="settings" aria-labelledby="settings-h">
         <h2 id="settings-h"><span class="n">09</span>Settings</h2>
-        <p>Open the settings with the <b>red eye button</b> in the top-left corner of the title screen (or the pause menu, for operators), through <b>Mod Menu</b> on Fabric, or from the <b>Mods</b> list on NeoForge. They are saved in <code>config/thehollowing.json</code>.</p>
+        <p>Open the settings with the <b>red eye button</b> in the top-left corner of the title screen (or the pause menu, for operators), through <b>Mod Menu</b> on Fabric, or from the <b>Mods</b> list on NeoForge. The menu has four tabs. Point at an option to see what it does, then press <b>Apply</b>, or <b>Undo</b> to go back. They are saved in <code>config/thehollowing.json</code>.</p>
         <div class="table-wrap">
           <table>
             <thead><tr><th scope="col">Setting</th><th scope="col">What it does</th></tr></thead>
             <tbody>
-              <tr><td>Intensity</td><td><b>Normal</b> is a slow burn. <b>Intense</b> doubles how fast Dread grows, brings events and hunts more often, and stops sleep from calming you.</td></tr>
+              <tr><th scope="rowgroup" colspan="2">General</th></tr>
+              <tr><td>Intensity</td><td><b>Normal</b> is a slow burn. <b>Intense</b> doubles how fast Dread grows, brings events and hunts more often, and stops sleep from calming you. Not meant for a first playthrough.</td></tr>
               <tr><td>Dread Speed</td><td>How fast fear builds, from 0.5x to 3x. Intense doubles it on top.</td></tr>
+              <tr><td>Quiet Days</td><td>Days of calm before anything starts to happen.</td></tr>
+              <tr><td>Events Per Hour</td><td>The most events that can happen to you in one hour. Intense raises this to at least 14.</td></tr>
+              <tr><th scope="rowgroup" colspan="2">Monsters &amp; Events</th></tr>
               <tr><td>World Events</td><td>Lets it open doors, snuff torches and leave signs.</td></tr>
-              <tr><td>Fake Chat</td><td>Lets strangers who are not there write in chat.</td></tr>
               <tr><td>Monsters Can Kill</td><td>When off, the Shadow Stalker only ever leaves you on half a heart.</td></tr>
-              <tr><td>Chase Sting</td><td>Plays a sting when a hunt begins.</td></tr>
               <tr><td>The Hollow</td><td>When on, a Hollow monster that kills you drags you into the Hollow instead. Find the way out or die there for real. On by default.</td></tr>
+              <tr><td>Structure Events</td><td>When on, ruins remember you: disturb the remains, light the camp&rsquo;s fire or ring the cache&rsquo;s bell and something comes.</td></tr>
+              <tr><th scope="rowgroup" colspan="2">Scares</th></tr>
               <tr><td>Jumpscares</td><td>Sudden faces and screams. Turn this off if you are sensitive to flashing or sudden loud sounds.</td></tr>
+              <tr><td>Chase Sting</td><td>Plays a sting when a hunt begins.</td></tr>
+              <tr><th scope="rowgroup" colspan="2">Chat &amp; Voice</th></tr>
+              <tr><td>Fake Chat</td><td>Lets strangers who are not there write in chat.</td></tr>
+              <tr><td>Voice Recording</td><td><b>Your setting.</b> Only with Simple Voice Chat. When on, the server keeps short clips of your voice in memory so the Mimic can imitate you. They are never saved to disk or sent anywhere, and they are wiped when the server stops.</td></tr>
+              <tr><td>Mimic Voices</td><td><b>World setting.</b> Lets the Mimic copy voices in this world at all. Each player still has to turn on Voice Recording for themselves.</td></tr>
             </tbody>
           </table>
         </div>
         <div class="callout">
           <b>On servers</b>
-          <p>Only the server&rsquo;s own config counts. Server owners can switch with <code>/thehollowing intensity intense</code>.</p>
+          <p>For world settings, only the server&rsquo;s own config counts. Server owners can switch with <code>/thehollowing intensity intense</code>. Voice Recording is always your own choice: a server cannot turn it on for you.</p>
         </div>
         <p>The questions it recognises and its answers live in <code>config/thehollowing_chat.json</code>. Use <code>&amp;k</code> for scrambled text and <code>%player%</code> for the player&rsquo;s name.</p>
       </section>
@@ -927,9 +1172,13 @@
               <tr><td><code>/thehollowing intensity [normal|intense]</code></td><td>Shows or switches the intensity.</td></tr>
               <tr><td><code>/thehollowing dread &lt;player&gt; [value]</code></td><td>Shows or sets a player&rsquo;s Dread.</td></tr>
               <tr><td><code>/thehollowing event &lt;id&gt; &lt;player&gt;</code></td><td>Fires an event right away. Tells you what it needs if it cannot run.</td></tr>
-              <tr><td><code>/thehollowing summon &lt;player&gt;</code></td><td>Starts a hunt.</td></tr>
+              <tr><td><code>/thehollowing summon [player]</code></td><td>Starts a hunt.</td></tr>
+              <tr><td><code>/thehollowing hollow [player]</code></td><td>Sends a player to the Hollow.</td></tr>
+              <tr><td><code>/thehollowing escape [player]</code></td><td>Takes a player out of the Hollow and back home.</td></tr>
               <tr><td><code>/thehollowing reload</code></td><td>Reloads both config files.</td></tr>
               <tr><td><code>/thehollowing lootchest set &lt;name&gt;</code></td><td>Gives the chest you look at one of the mod&rsquo;s loot tables.</td></tr>
+              <tr><td><code>/thehollowing lootchest info</code></td><td>Shows which loot table the chest you look at has.</td></tr>
+              <tr><td><code>/thehollowing lootchest list</code></td><td>Lists all of the mod&rsquo;s chest loot tables.</td></tr>
               <tr><td><code>/thehollowingdebug</code></td><td>Dread overlay for testing. Operators only.</td></tr>
             </tbody>
           </table>
@@ -947,6 +1196,12 @@
           <dd>Not while it is after you. You can only drive it away. Wild ones that are not hunting anyone can be fought.</dd>
           <dt>My torch went out and will not light up again.</dt>
           <dd>That is a Burnt-Out Torch. Craft it with coal or charcoal to get a working torch back.</dd>
+          <dt>How do I get out of the Hollow?</dt>
+          <dd>Follow the ringing bell, or craft a Bellwether and use it. The doorway is made of Hollow Bricks and glowing Veil Pillars.</dd>
+          <dt>How do I fight the Unmade?</dt>
+          <dd>Craft a Grave Bell from Veil Shards, Hollow Hearts, Bell Shards and a bell, and ring it in the Hollow. Come with good gear.</dd>
+          <dt>Does the mod record my voice?</dt>
+          <dd>Only if you have Simple Voice Chat and turn on Voice Recording yourself. The clips stay in the server&rsquo;s memory, are never saved or sent anywhere, and are deleted when the server stops. Leave it off and nothing is recorded.</dd>
           <dt>Can I put it in my modpack?</dt>
           <dd>Yes, as long as you use the official release and credit PluggLab Studio. See the <a href="license/">license</a> for the details.</dd>
           <dt>Where do I report a bug?</dt>
